@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-28T12:23:24.797550+00:00",
+  "generated_at": "2026-11-29T12:37:31.850267+00:00",
   "count": 56,
   "chunks": [
     {
-      "chunk_id": "92a62d2a-2158-4c58-8d0f-1c166b02058a",
+      "chunk_id": "620a95db-cc0e-40ca-9a2b-41dbfb41b89a",
       "text": "The expense ratio of HDFC ELSS Tax Saver Fund - Direct Plan Growth is 1.18%.",
       "source_url": "https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth",
       "source": "groww.in",
@@ -16,10 +16,10 @@
       "unit": "%",
       "display_value": "1.18%",
       "last_updated": "2026-11-27",
-      "content_hash": "sha256:cf7c7265c43fcc0eaef7d23686d50b36310aa23e853ec8f99e36d661a2853697"
+      "content_hash": "sha256:d61ef599070f2e390ffe2da1ea3fa932a2c88474a0838ebed91c0c04a3a6deb5"
     },
     {
-      "chunk_id": "c95ff555-cc5c-47a1-a0e4-8d876161f011",
+      "chunk_id": "2854f684-ede5-4b9c-8a32-3a0be32c220a",
       "text": "The exit load of HDFC ELSS Tax Saver Fund - Direct Plan Growth is Nil.",
       "source_url": "https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth",
       "source": "groww.in",
@@ -32,10 +32,10 @@
       "unit": null,
       "display_value": "Nil",
       "last_updated": "2026-11-27",
-      "content_hash": "sha256:cf7c7265c43fcc0eaef7d23686d50b36310aa23e853ec8f99e36d661a2853697"
+      "content_hash": "sha256:d61ef599070f2e390ffe2da1ea3fa932a2c88474a0838ebed91c0c04a3a6deb5"
     },
     {
-      "chunk_id": "9e6b801a-62de-452a-80cf-5125e80c25ff",
+      "chunk_id": "045dc2cd-d61b-43a4-a749-0a5f52cddf45",
       "text": "The minimum SIP amount for HDFC ELSS Tax Saver Fund - Direct Plan Growth is ₹500.",
       "source_url": "https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth",
       "source": "groww.in",
@@ -48,10 +48,10 @@
       "unit": "INR",
       "display_value": "₹500",
       "last_updated": "2026-11-27",
-      "content_hash": "sha256:cf7c7265c43fcc0eaef7d23686d50b36310aa23e853ec8f99e36d661a2853697"
+      "content_hash": "sha256:d61ef599070f2e390ffe2da1ea3fa932a2c88474a0838ebed91c0c04a3a6deb5"
     },
     {
-      "chunk_id": "0600d399-2b72-4b20-9413-a8be50744cd1",
+      "chunk_id": "3b8cf7bf-26c8-4fed-aac4-5b19f4b3e80b",
       "text": "The minimum lumpsum investment for HDFC ELSS Tax Saver Fund - Direct Plan Growth is ₹500.",
       "source_url": "https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth",
       "source": "groww.in",
@@ -64,10 +64,10 @@
       "unit": "INR",
       "display_value": "₹500",
       "last_updated": "2026-11-27",
-      "content_hash": "sha256:cf7c7265c43fcc0eaef7d23686d50b36310aa23e853ec8f99e36d661a2853697"
+      "content_hash": "sha256:d61ef599070f2e390ffe2da1ea3fa932a2c88474a0838ebed91c0c04a3a6deb5"
     },
     {
-      "chunk_id": "571b889b-07a2-4b08-a5e8-d55560de7959",
+      "chunk_id": "f7912ffd-7e0d-4784-a334-0832396d0ba2",
       "text": "The lock-in period for HDFC ELSS Tax Saver Fund - Direct Plan Growth is 3 years.",
       "source_url": "https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth",
       "source": "groww.in",
@@ -80,10 +80,10 @@
       "unit": null,
       "display_value": "3 years",
       "last_updated": "2026-11-27",
-      "content_hash": "sha256:cf7c7265c43fcc0eaef7d23686d50b36310aa23e853ec8f99e36d661a2853697"
+      "content_hash": "sha256:d61ef599070f2e390ffe2da1ea3fa932a2c88474a0838ebed91c0c04a3a6deb5"
     },
     {
-      "chunk_id": "3ed69cd7-fd73-4955-af12-17a015b2764d",
+      "chunk_id": "409cab1f-2af4-4ea9-b497-ffca1acf2eaa",
       "text": "The riskometer classification of HDFC ELSS Tax Saver Fund - Direct Plan Growth is Moderately High.",
       "source_url": "https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth",
       "source": "groww.in",
@@ -96,10 +96,10 @@
       "unit": null,
       "display_value": "Moderately High",
       "last_updated": "2026-11-27",
-      "content_hash": "sha256:cf7c7265c43fcc0eaef7d23686d50b36310aa23e853ec8f99e36d661a2853697"
+      "content_hash": "sha256:d61ef599070f2e390ffe2da1ea3fa932a2c88474a0838ebed91c0c04a3a6deb5"
     },
     {
-      "chunk_id": "a018daf8-7270-4904-9e96-d1929a5da5fa",
+      "chunk_id": "0e9349e2-7581-48c2-a916-2f0c62174e97",
       "text": "The benchmark index of HDFC ELSS Tax Saver Fund - Direct Plan Growth is NIFTY 500 Total Return Index.",
       "source_url": "https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth",
       "source": "groww.in",
@@ -112,10 +112,10 @@
       "unit": null,
       "display_value": "NIFTY 500 Total Return Index",
       "last_updated": "2026-11-27",
-      "content_hash": "sha256:cf7c7265c43fcc0eaef7d23686d50b36310aa23e853ec8f99e36d661a2853697"
+      "content_hash": "sha256:d61ef599070f2e390ffe2da1ea3fa932a2c88474a0838ebed91c0c04a3a6deb5"
     },
     {
-      "chunk_id": "d4934301-7ed8-451c-9754-bd24266bb4db",
+      "chunk_id": "3e43e228-810b-4cfd-8c27-a292a187afd4",
       "text": "The fund category of HDFC ELSS Tax Saver Fund - Direct Plan Growth is Equity / ELSS.",
       "source_url": "https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth",
       "source": "groww.in",
@@ -128,10 +128,10 @@
       "unit": null,
       "display_value": "Equity / ELSS",
       "last_updated": "2026-11-27",
-      "content_hash": "sha256:cf7c7265c43fcc0eaef7d23686d50b36310aa23e853ec8f99e36d661a2853697"
+      "content_hash": "sha256:d61ef599070f2e390ffe2da1ea3fa932a2c88474a0838ebed91c0c04a3a6deb5"
     },
     {
-      "chunk_id": "cd1784a0-b016-4559-a1bf-8a11637b2acb",
+      "chunk_id": "fef82632-4e16-4988-8364-ba1190442e33",
       "text": "The fund house (AMC) for HDFC ELSS Tax Saver Fund - Direct Plan Growth is HDFC.",
       "source_url": "https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth",
       "source": "groww.in",
@@ -144,10 +144,10 @@
       "unit": null,
       "display_value": "HDFC",
       "last_updated": "2026-11-27",
-      "content_hash": "sha256:cf7c7265c43fcc0eaef7d23686d50b36310aa23e853ec8f99e36d661a2853697"
+      "content_hash": "sha256:d61ef599070f2e390ffe2da1ea3fa932a2c88474a0838ebed91c0c04a3a6deb5"
     },
     {
-      "chunk_id": "6d411657-7f4e-4dca-a5f3-357bc2679f29",
+      "chunk_id": "9eba33e8-ccf8-4390-9ac3-bafd390cb3a5",
       "text": "The NAV of HDFC ELSS Tax Saver Fund - Direct Plan Growth is 1576.718.",
       "source_url": "https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth",
       "source": "groww.in",
@@ -160,10 +160,10 @@
       "unit": null,
       "display_value": "1576.718",
       "last_updated": "2026-11-27",
-      "content_hash": "sha256:cf7c7265c43fcc0eaef7d23686d50b36310aa23e853ec8f99e36d661a2853697"
+      "content_hash": "sha256:d61ef599070f2e390ffe2da1ea3fa932a2c88474a0838ebed91c0c04a3a6deb5"
     },
     {
-      "chunk_id": "832479ae-7a8f-4548-892e-8491afb09dd3",
+      "chunk_id": "9777d794-a3ab-4b5a-a2f6-6c0c939afe81",
       "text": "The NAV as-of date for HDFC ELSS Tax Saver Fund - Direct Plan Growth is 27-Nov-2026.",
       "source_url": "https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth",
       "source": "groww.in",
@@ -176,10 +176,10 @@
       "unit": null,
       "display_value": "27-Nov-2026",
       "last_updated": "2026-11-27",
-      "content_hash": "sha256:cf7c7265c43fcc0eaef7d23686d50b36310aa23e853ec8f99e36d661a2853697"
+      "content_hash": "sha256:d61ef599070f2e390ffe2da1ea3fa932a2c88474a0838ebed91c0c04a3a6deb5"
     },
     {
-      "chunk_id": "4c9db960-a5a8-45ac-b751-4159d26d8720",
+      "chunk_id": "efcf3b7c-5841-449d-ba35-ee62dd5badf2",
       "text": "The AUM of HDFC ELSS Tax Saver Fund - Direct Plan Growth is 15108.43 crore.",
       "source_url": "https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth",
       "source": "groww.in",
@@ -192,10 +192,10 @@
       "unit": null,
       "display_value": "15108.43",
       "last_updated": "2026-11-27",
-      "content_hash": "sha256:cf7c7265c43fcc0eaef7d23686d50b36310aa23e853ec8f99e36d661a2853697"
+      "content_hash": "sha256:d61ef599070f2e390ffe2da1ea3fa932a2c88474a0838ebed91c0c04a3a6deb5"
     },
     {
-      "chunk_id": "e613aaa4-9bd0-4750-8ab7-5da3411d3655",
+      "chunk_id": "f8961568-7b24-48ef-a70c-220add20b2b0",
       "text": "The expense ratio of HDFC Equity Fund - Direct Growth is 0.74%.",
       "source_url": "https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth",
       "source": "groww.in",
@@ -208,10 +208,10 @@
       "unit": "%",
       "display_value": "0.74%",
       "last_updated": "2026-11-27",
-      "content_hash": "sha256:369ac780803ad96ab8811637f4c7c4a92cf0064024d16e0211c788dbfdbac239"
+      "content_hash": "sha256:b6e344061e35cbc13e8e4c928b324d5136b6e10e238a57e22c56eb497acbddae"
     },
     {
-      "chunk_id": "ea3ccc4b-b053-4ee3-a284-ce2417b5c136",
+      "chunk_id": "1847b4c3-4853-46e4-b6ef-8a6b41c24de8",
       "text": "The exit load of HDFC Equity Fund - Direct Growth is Exit load of 1% if redeemed within 1 year.",
       "source_url": "https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth",
       "source": "groww.in",
@@ -224,10 +224,10 @@
       "unit": null,
       "display_value": "Exit load of 1% if redeemed within 1 year",
       "last_updated": "2026-11-27",
-      "content_hash": "sha256:369ac780803ad96ab8811637f4c7c4a92cf0064024d16e0211c788dbfdbac239"
+      "content_hash": "sha256:b6e344061e35cbc13e8e4c928b324d5136b6e10e238a57e22c56eb497acbddae"
     },
     {
-      "chunk_id": "1ee4dafe-c1dd-4746-856a-803e69d9bff6",
+      "chunk_id": "4f4a42bb-994e-4a8a-8898-75e7f3b5662b",
       "text": "The minimum SIP amount for HDFC Equity Fund - Direct Growth is ₹100.",
       "source_url": "https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth",
       "source": "groww.in",
@@ -240,10 +240,10 @@
       "unit": "INR",
       "display_value": "₹100",
       "last_updated": "2026-11-27",
-      "content_hash": "sha256:369ac780803ad96ab8811637f4c7c4a92cf0064024d16e0211c788dbfdbac239"
+      "content_hash": "sha256:b6e344061e35cbc13e8e4c928b324d5136b6e10e238a57e22c56eb497acbddae"
     },
     {
-      "chunk_id": "a01f7131-f21a-4c8c-ad8c-7ebc8a09dee3",
+      "chunk_id": "9864e237-5da4-4caa-a843-b94cc1352287",
       "text": "The minimum lumpsum investment for HDFC Equity Fund - Direct Growth is ₹100.",
       "source_url": "https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth",
       "source": "groww.in",
@@ -256,10 +256,10 @@
       "unit": "INR",
       "display_value": "₹100",
       "last_updated": "2026-11-27",
-      "content_hash": "sha256:369ac780803ad96ab8811637f4c7c4a92cf0064024d16e0211c788dbfdbac239"
+      "content_hash": "sha256:b6e344061e35cbc13e8e4c928b324d5136b6e10e238a57e22c56eb497acbddae"
     },
     {
-      "chunk_id": "225169fc-ed4a-4604-a08c-d86a8d00c362",
+      "chunk_id": "c48e7d51-b7a9-42d9-a2e6-7e70c6506352",
       "text": "The riskometer classification of HDFC Equity Fund - Direct Growth is Moderately High.",
       "source_url": "https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth",
       "source": "groww.in",
@@ -272,10 +272,10 @@
       "unit": null,
       "display_value": "Moderately High",
       "last_updated": "2026-11-27",
-      "content_hash": "sha256:369ac780803ad96ab8811637f4c7c4a92cf0064024d16e0211c788dbfdbac239"
+      "content_hash": "sha256:b6e344061e35cbc13e8e4c928b324d5136b6e10e238a57e22c56eb497acbddae"
     },
     {
-      "chunk_id": "d7d8f16d-b545-40f3-9a7e-fe400cc41e75",
+      "chunk_id": "f558f5b5-22fc-43be-ac87-7192ec3ca549",
       "text": "The benchmark index of HDFC Equity Fund - Direct Growth is NIFTY 500 Total Return Index.",
       "source_url": "https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth",
       "source": "groww.in",
@@ -288,10 +288,10 @@
       "unit": null,
       "display_value": "NIFTY 500 Total Return Index",
       "last_updated": "2026-11-27",
-      "content_hash": "sha256:369ac780803ad96ab8811637f4c7c4a92cf0064024d16e0211c788dbfdbac239"
+      "content_hash": "sha256:b6e344061e35cbc13e8e4c928b324d5136b6e10e238a57e22c56eb497acbddae"
     },
     {
-      "chunk_id": "e0517a4a-11dc-4f45-b185-00bfe3311e0a",
+      "chunk_id": "a6f94a02-21ea-4902-aabe-119e0422a2f4",
       "text": "The fund category of HDFC Equity Fund - Direct Growth is Equity / Flexi Cap.",
       "source_url": "https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth",
       "source": "groww.in",
@@ -304,10 +304,10 @@
       "unit": null,
       "display_value": "Equity / Flexi Cap",
       "last_updated": "2026-11-27",
-      "content_hash": "sha256:369ac780803ad96ab8811637f4c7c4a92cf0064024d16e0211c788dbfdbac239"
+      "content_hash": "sha256:b6e344061e35cbc13e8e4c928b324d5136b6e10e238a57e22c56eb497acbddae"
     },
     {
-      "chunk_id": "1aa399ac-384b-446f-95fb-a16f863a797c",
+      "chunk_id": "99ca05f8-9c10-48f1-b646-c79f51463688",
       "text": "The fund house (AMC) for HDFC Equity Fund - Direct Growth is HDFC.",
       "source_url": "https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth",
       "source": "groww.in",
@@ -320,10 +320,10 @@
       "unit": null,
       "display_value": "HDFC",
       "last_updated": "2026-11-27",
-      "content_hash": "sha256:369ac780803ad96ab8811637f4c7c4a92cf0064024d16e0211c788dbfdbac239"
+      "content_hash": "sha256:b6e344061e35cbc13e8e4c928b324d5136b6e10e238a57e22c56eb497acbddae"
     },
     {
-      "chunk_id": "54a64b55-0f24-4fca-86e5-375e1ea278db",
+      "chunk_id": "a307004c-3321-429e-a9e6-a295195ab954",
       "text": "The NAV of HDFC Equity Fund - Direct Growth is 2410.362.",
       "source_url": "https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth",
       "source": "groww.in",
@@ -336,10 +336,10 @@
       "unit": null,
       "display_value": "2410.362",
       "last_updated": "2026-11-27",
-      "content_hash": "sha256:369ac780803ad96ab8811637f4c7c4a92cf0064024d16e0211c788dbfdbac239"
+      "content_hash": "sha256:b6e344061e35cbc13e8e4c928b324d5136b6e10e238a57e22c56eb497acbddae"
     },
     {
-      "chunk_id": "09fe0d06-7ee1-4ad4-91af-2d1ec7b4cf20",
+      "chunk_id": "eb07e440-0a6f-4e2c-8a6b-ddc921abe3e1",
       "text": "The NAV as-of date for HDFC Equity Fund - Direct Growth is 27-Nov-2026.",
       "source_url": "https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth",
       "source": "groww.in",
@@ -352,10 +352,10 @@
       "unit": null,
       "display_value": "27-Nov-2026",
       "last_updated": "2026-11-27",
-      "content_hash": "sha256:369ac780803ad96ab8811637f4c7c4a92cf0064024d16e0211c788dbfdbac239"
+      "content_hash": "sha256:b6e344061e35cbc13e8e4c928b324d5136b6e10e238a57e22c56eb497acbddae"
     },
     {
-      "chunk_id": "165847e9-fe02-4b48-83c8-86a23daa936a",
+      "chunk_id": "55e7f048-1df8-4b75-9b85-46f49f31a92d",
       "text": "The AUM of HDFC Equity Fund - Direct Growth is 110441.27 crore.",
       "source_url": "https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth",
       "source": "groww.in",
@@ -368,10 +368,10 @@
       "unit": null,
       "display_value": "110441.27",
       "last_updated": "2026-11-27",
-      "content_hash": "sha256:369ac780803ad96ab8811637f4c7c4a92cf0064024d16e0211c788dbfdbac239"
+      "content_hash": "sha256:b6e344061e35cbc13e8e4c928b324d5136b6e10e238a57e22c56eb497acbddae"
     },
     {
-      "chunk_id": "b32908e0-949e-4821-9d05-fd170559bbe9",
+      "chunk_id": "0ddf5026-0705-4089-9771-d99813a8b61d",
       "text": "The expense ratio of HDFC Focused Fund - Direct Growth is 0.82%.",
       "source_url": "https://groww.in/mutual-funds/hdfc-focused-fund-direct-growth",
       "source": "groww.in",
@@ -384,10 +384,10 @@
       "unit": "%",
       "display_value": "0.82%",
       "last_updated": "2026-11-27",
-      "content_hash": "sha256:1a4690e73f8df18667e9c7a3f707f7a3357b67102431b3b5525d63e5d0148ff4"
+      "content_hash": "sha256:0c47aeb5a9b44ebc4234f0d3120c8c59f7e1a3df268d56fe8bb14632e4a24d0e"
     },
     {
-      "chunk_id": "6cfa20c1-6ae1-432b-a52e-06e74e3f4a38",
+      "chunk_id": "edba8678-9097-4d4e-a8b1-1e796dc01ef4",
       "text": "The exit load of HDFC Focused Fund - Direct Growth is Exit load of 1% if redeemed within 1 year.",
       "source_url": "https://groww.in/mutual-funds/hdfc-focused-fund-direct-growth",
       "source": "groww.in",
@@ -400,10 +400,10 @@
       "unit": null,
       "display_value": "Exit load of 1% if redeemed within 1 year",
       "last_updated": "2026-11-27",
-      "content_hash": "sha256:1a4690e73f8df18667e9c7a3f707f7a3357b67102431b3b5525d63e5d0148ff4"
+      "content_hash": "sha256:0c47aeb5a9b44ebc4234f0d3120c8c59f7e1a3df268d56fe8bb14632e4a24d0e"
     },
     {
-      "chunk_id": "26969dd0-dc76-47f1-8f0a-e3b92dc430be",
+      "chunk_id": "b7d0c045-4e71-4775-887a-29a27f1f91c6",
       "text": "The minimum SIP amount for HDFC Focused Fund - Direct Growth is ₹100.",
       "source_url": "https://groww.in/mutual-funds/hdfc-focused-fund-direct-growth",
       "source": "groww.in",
@@ -416,10 +416,10 @@
       "unit": "INR",
       "display_value": "₹100",
       "last_updated": "2026-11-27",
-      "content_hash": "sha256:1a4690e73f8df18667e9c7a3f707f7a3357b67102431b3b5525d63e5d0148ff4"
+      "content_hash": "sha256:0c47aeb5a9b44ebc4234f0d3120c8c59f7e1a3df268d56fe8bb14632e4a24d0e"
     },
     {
-      "chunk_id": "be1865e8-2d08-4e93-9458-311a74cae3b2",
+      "chunk_id": "2daa052f-b77d-46fd-9e81-e8cfa922f6fc",
       "text": "The minimum lumpsum investment for HDFC Focused Fund - Direct Growth is ₹100.",
       "source_url": "https://groww.in/mutual-funds/hdfc-focused-fund-direct-growth",
       "source": "groww.in",
@@ -432,10 +432,10 @@
       "unit": "INR",
       "display_value": "₹100",
       "last_updated": "2026-11-27",
-      "content_hash": "sha256:1a4690e73f8df18667e9c7a3f707f7a3357b67102431b3b5525d63e5d0148ff4"
+      "content_hash": "sha256:0c47aeb5a9b44ebc4234f0d3120c8c59f7e1a3df268d56fe8bb14632e4a24d0e"
     },
     {
-      "chunk_id": "cc77a578-1d12-4a66-b443-8093be40dfd9",
+      "chunk_id": "5a52390b-3ad9-4995-a259-d0abe34b67c5",
       "text": "The riskometer classification of HDFC Focused Fund - Direct Growth is Moderately High Riskometer.",
       "source_url": "https://groww.in/mutual-funds/hdfc-focused-fund-direct-growth",
       "source": "groww.in",
@@ -448,10 +448,10 @@
       "unit": null,
       "display_value": "Moderately High Riskometer",
       "last_updated": "2026-11-27",
-      "content_hash": "sha256:1a4690e73f8df18667e9c7a3f707f7a3357b67102431b3b5525d63e5d0148ff4"
+      "content_hash": "sha256:0c47aeb5a9b44ebc4234f0d3120c8c59f7e1a3df268d56fe8bb14632e4a24d0e"
     },
     {
-      "chunk_id": "49d0ebae-5232-471c-85b0-9f54248144e1",
+      "chunk_id": "6fd511f9-0777-473c-b9f9-999296c302b6",
       "text": "The benchmark index of HDFC Focused Fund - Direct Growth is NIFTY 500 Total Return Index.",
       "source_url": "https://groww.in/mutual-funds/hdfc-focused-fund-direct-growth",
       "source": "groww.in",
@@ -464,10 +464,10 @@
       "unit": null,
       "display_value": "NIFTY 500 Total Return Index",
       "last_updated": "2026-11-27",
-      "content_hash": "sha256:1a4690e73f8df18667e9c7a3f707f7a3357b67102431b3b5525d63e5d0148ff4"
+      "content_hash": "sha256:0c47aeb5a9b44ebc4234f0d3120c8c59f7e1a3df268d56fe8bb14632e4a24d0e"
     },
     {
-      "chunk_id": "d761d355-f179-408d-bf9f-6374e64146d7",
+      "chunk_id": "858740c3-0bfb-48f4-ae43-ed7e0110652b",
       "text": "The fund category of HDFC Focused Fund - Direct Growth is Equity / Focused.",
       "source_url": "https://groww.in/mutual-funds/hdfc-focused-fund-direct-growth",
       "source": "groww.in",
@@ -480,10 +480,10 @@
       "unit": null,
       "display_value": "Equity / Focused",
       "last_updated": "2026-11-27",
-      "content_hash": "sha256:1a4690e73f8df18667e9c7a3f707f7a3357b67102431b3b5525d63e5d0148ff4"
+      "content_hash": "sha256:0c47aeb5a9b44ebc4234f0d3120c8c59f7e1a3df268d56fe8bb14632e4a24d0e"
     },
     {
-      "chunk_id": "f1bf96c3-b05f-4727-872e-cf345797e48a",
+      "chunk_id": "5b3dd833-51b9-4ad5-97d4-50c232b51fba",
       "text": "The fund house (AMC) for HDFC Focused Fund - Direct Growth is HDFC.",
       "source_url": "https://groww.in/mutual-funds/hdfc-focused-fund-direct-growth",
       "source": "groww.in",
@@ -496,10 +496,10 @@
       "unit": null,
       "display_value": "HDFC",
       "last_updated": "2026-11-27",
-      "content_hash": "sha256:1a4690e73f8df18667e9c7a3f707f7a3357b67102431b3b5525d63e5d0148ff4"
+      "content_hash": "sha256:0c47aeb5a9b44ebc4234f0d3120c8c59f7e1a3df268d56fe8bb14632e4a24d0e"
     },
     {
-      "chunk_id": "b287d62b-8040-4957-bf4a-c194afd1ac54",
+      "chunk_id": "46d8c045-3113-43ed-a1b1-e1caf8ed3ac0",
       "text": "The NAV of HDFC Focused Fund - Direct Growth is 285.605.",
       "source_url": "https://groww.in/mutual-funds/hdfc-focused-fund-direct-growth",
       "source": "groww.in",
@@ -512,10 +512,10 @@
       "unit": null,
       "display_value": "285.605",
       "last_updated": "2026-11-27",
-      "content_hash": "sha256:1a4690e73f8df18667e9c7a3f707f7a3357b67102431b3b5525d63e5d0148ff4"
+      "content_hash": "sha256:0c47aeb5a9b44ebc4234f0d3120c8c59f7e1a3df268d56fe8bb14632e4a24d0e"
     },
     {
-      "chunk_id": "ad298d00-c687-48f0-a26b-30a42843807b",
+      "chunk_id": "34bbaaa6-a59e-4e7a-9658-fa3c09071447",
       "text": "The NAV as-of date for HDFC Focused Fund - Direct Growth is 27-Nov-2026.",
       "source_url": "https://groww.in/mutual-funds/hdfc-focused-fund-direct-growth",
       "source": "groww.in",
@@ -528,10 +528,10 @@
       "unit": null,
       "display_value": "27-Nov-2026",
       "last_updated": "2026-11-27",
-      "content_hash": "sha256:1a4690e73f8df18667e9c7a3f707f7a3357b67102431b3b5525d63e5d0148ff4"
+      "content_hash": "sha256:0c47aeb5a9b44ebc4234f0d3120c8c59f7e1a3df268d56fe8bb14632e4a24d0e"
     },
     {
-      "chunk_id": "7bbde64b-7da4-4be2-901e-0f3632751128",
+      "chunk_id": "d6e43c50-483e-4837-b58a-e4a594a3053f",
       "text": "The AUM of HDFC Focused Fund - Direct Growth is 26955.9 crore.",
       "source_url": "https://groww.in/mutual-funds/hdfc-focused-fund-direct-growth",
       "source": "groww.in",
@@ -544,11 +544,11 @@
       "unit": null,
       "display_value": "26955.9",
       "last_updated": "2026-11-27",
-      "content_hash": "sha256:1a4690e73f8df18667e9c7a3f707f7a3357b67102431b3b5525d63e5d0148ff4"
+      "content_hash": "sha256:0c47aeb5a9b44ebc4234f0d3120c8c59f7e1a3df268d56fe8bb14632e4a24d0e"
     },
     {
-      "chunk_id": "90dede47-4ce5-4efb-9a46-f246eae57123",
-      "text": "The expense ratio of HDFC Large Cap Fund - Direct Growth is 0.98%.",
+      "chunk_id": "785996fe-a0e6-4a39-909b-01a4b8ebfdd8",
+      "text": "The expense ratio of HDFC Large Cap Fund - Direct Growth is 0.99%.",
       "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
       "source": "groww.in",
       "scheme_id": "hdfc-large-cap",
@@ -556,14 +556,14 @@
       "scheme_category": "large-cap",
       "amc": "HDFC Mutual Fund",
       "field": "expense_ratio",
-      "value": 0.98,
+      "value": 0.99,
       "unit": "%",
-      "display_value": "0.98%",
+      "display_value": "0.99%",
       "last_updated": "2026-11-27",
-      "content_hash": "sha256:aebd57d12f28a244bf6afe94e82b210108253bdc4fbfd968ec0ef14b9b0df9ed"
+      "content_hash": "sha256:2249e8720b92d3461128765984e5d8b6f27718fcc921ed3addda7c1e8ef65f8c"
     },
     {
-      "chunk_id": "dec68eb0-f83d-443e-8626-cb16e85b1493",
+      "chunk_id": "15ce337a-fe08-4ba6-b8b9-ce586a2480db",
       "text": "The exit load of HDFC Large Cap Fund - Direct Growth is Exit load of 1% if redeemed within 1 year.",
       "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
       "source": "groww.in",
@@ -576,10 +576,10 @@
       "unit": null,
       "display_value": "Exit load of 1% if redeemed within 1 year",
       "last_updated": "2026-11-27",
-      "content_hash": "sha256:aebd57d12f28a244bf6afe94e82b210108253bdc4fbfd968ec0ef14b9b0df9ed"
+      "content_hash": "sha256:2249e8720b92d3461128765984e5d8b6f27718fcc921ed3addda7c1e8ef65f8c"
     },
     {
-      "chunk_id": "dff9d593-29fc-4483-995d-cc3c1286fe51",
+      "chunk_id": "5fe764ec-4689-42c8-895a-33dd8482eee2",
       "text": "The minimum SIP amount for HDFC Large Cap Fund - Direct Growth is ₹100.",
       "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
       "source": "groww.in",
@@ -592,10 +592,10 @@
       "unit": "INR",
       "display_value": "₹100",
       "last_updated": "2026-11-27",
-      "content_hash": "sha256:aebd57d12f28a244bf6afe94e82b210108253bdc4fbfd968ec0ef14b9b0df9ed"
+      "content_hash": "sha256:2249e8720b92d3461128765984e5d8b6f27718fcc921ed3addda7c1e8ef65f8c"
     },
     {
-      "chunk_id": "fd31ae25-f011-4168-9f58-e5974956dcbc",
+      "chunk_id": "8bded8ad-e2b1-4394-9c17-a99f86246cad",
       "text": "The minimum lumpsum investment for HDFC Large Cap Fund - Direct Growth is ₹100.",
       "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
       "source": "groww.in",
@@ -608,10 +608,10 @@
       "unit": "INR",
       "display_value": "₹100",
       "last_updated": "2026-11-27",
-      "content_hash": "sha256:aebd57d12f28a244bf6afe94e82b210108253bdc4fbfd968ec0ef14b9b0df9ed"
+      "content_hash": "sha256:2249e8720b92d3461128765984e5d8b6f27718fcc921ed3addda7c1e8ef65f8c"
     },
     {
-      "chunk_id": "e666074d-94e2-46f0-a175-c17497d8e9cf",
+      "chunk_id": "5ce6ed5c-a993-4f33-a614-ebafa3a57d4a",
       "text": "The riskometer classification of HDFC Large Cap Fund - Direct Growth is Moderately High Riskometer.",
       "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
       "source": "groww.in",
@@ -624,10 +624,10 @@
       "unit": null,
       "display_value": "Moderately High Riskometer",
       "last_updated": "2026-11-27",
-      "content_hash": "sha256:aebd57d12f28a244bf6afe94e82b210108253bdc4fbfd968ec0ef14b9b0df9ed"
+      "content_hash": "sha256:2249e8720b92d3461128765984e5d8b6f27718fcc921ed3addda7c1e8ef65f8c"
     },
     {
-      "chunk_id": "8d0c8cab-bb53-44cd-8f3b-d22271769718",
+      "chunk_id": "0aebb3cd-f72d-46b8-9800-ad0fa34c80d3",
       "text": "The benchmark index of HDFC Large Cap Fund - Direct Growth is NIFTY 100 Total Return Index.",
       "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
       "source": "groww.in",
@@ -640,10 +640,10 @@
       "unit": null,
       "display_value": "NIFTY 100 Total Return Index",
       "last_updated": "2026-11-27",
-      "content_hash": "sha256:aebd57d12f28a244bf6afe94e82b210108253bdc4fbfd968ec0ef14b9b0df9ed"
+      "content_hash": "sha256:2249e8720b92d3461128765984e5d8b6f27718fcc921ed3addda7c1e8ef65f8c"
     },
     {
-      "chunk_id": "2f382929-373a-4276-8631-a922790bae04",
+      "chunk_id": "3e1523dd-ea65-49f3-bd01-73ebfa1b49ae",
       "text": "The fund category of HDFC Large Cap Fund - Direct Growth is Equity / Large Cap.",
       "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
       "source": "groww.in",
@@ -656,10 +656,10 @@
       "unit": null,
       "display_value": "Equity / Large Cap",
       "last_updated": "2026-11-27",
-      "content_hash": "sha256:aebd57d12f28a244bf6afe94e82b210108253bdc4fbfd968ec0ef14b9b0df9ed"
+      "content_hash": "sha256:2249e8720b92d3461128765984e5d8b6f27718fcc921ed3addda7c1e8ef65f8c"
     },
     {
-      "chunk_id": "ca904259-abf2-46d2-80ca-9e01e056ad0f",
+      "chunk_id": "a17bb3c5-16b9-4bc0-b453-8e3e8916ea3f",
       "text": "The fund house (AMC) for HDFC Large Cap Fund - Direct Growth is HDFC.",
       "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
       "source": "groww.in",
@@ -672,10 +672,10 @@
       "unit": null,
       "display_value": "HDFC",
       "last_updated": "2026-11-27",
-      "content_hash": "sha256:aebd57d12f28a244bf6afe94e82b210108253bdc4fbfd968ec0ef14b9b0df9ed"
+      "content_hash": "sha256:2249e8720b92d3461128765984e5d8b6f27718fcc921ed3addda7c1e8ef65f8c"
     },
     {
-      "chunk_id": "62f4ccd1-6fdb-4811-b7bb-ca6f2f6b4fcd",
+      "chunk_id": "c4f05d97-0ac0-4831-a45f-72b92b218468",
       "text": "The NAV of HDFC Large Cap Fund - Direct Growth is 1283.744.",
       "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
       "source": "groww.in",
@@ -688,10 +688,10 @@
       "unit": null,
       "display_value": "1283.744",
       "last_updated": "2026-11-27",
-      "content_hash": "sha256:aebd57d12f28a244bf6afe94e82b210108253bdc4fbfd968ec0ef14b9b0df9ed"
+      "content_hash": "sha256:2249e8720b92d3461128765984e5d8b6f27718fcc921ed3addda7c1e8ef65f8c"
     },
     {
-      "chunk_id": "08757e99-15ae-4248-bef9-c776fe115073",
+      "chunk_id": "cd6aba87-e743-42cd-9b66-be68595f1e94",
       "text": "The NAV as-of date for HDFC Large Cap Fund - Direct Growth is 27-Nov-2026.",
       "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
       "source": "groww.in",
@@ -704,10 +704,10 @@
       "unit": null,
       "display_value": "27-Nov-2026",
       "last_updated": "2026-11-27",
-      "content_hash": "sha256:aebd57d12f28a244bf6afe94e82b210108253bdc4fbfd968ec0ef14b9b0df9ed"
+      "content_hash": "sha256:2249e8720b92d3461128765984e5d8b6f27718fcc921ed3addda7c1e8ef65f8c"
     },
     {
-      "chunk_id": "77e2e247-0b09-42a6-b7b1-9d4ee757a3bd",
+      "chunk_id": "0fca56d8-c8df-4109-90bb-d3e8f3b3c327",
       "text": "The AUM of HDFC Large Cap Fund - Direct Growth is 37466.3 crore.",
       "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
       "source": "groww.in",
@@ -720,10 +720,10 @@
       "unit": null,
       "display_value": "37466.3",
       "last_updated": "2026-11-27",
-      "content_hash": "sha256:aebd57d12f28a244bf6afe94e82b210108253bdc4fbfd968ec0ef14b9b0df9ed"
+      "content_hash": "sha256:2249e8720b92d3461128765984e5d8b6f27718fcc921ed3addda7c1e8ef65f8c"
     },
     {
-      "chunk_id": "79872003-afb5-4672-9c1d-8a0ef6bec48c",
+      "chunk_id": "15b70f99-b0cd-444c-aa23-b6ecac5cb537",
       "text": "The expense ratio of HDFC Mid Cap Fund - Direct Growth is 0.73%.",
       "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
       "source": "groww.in",
@@ -736,10 +736,10 @@
       "unit": "%",
       "display_value": "0.73%",
       "last_updated": "2026-11-27",
-      "content_hash": "sha256:bb498f7e2408f492d38f7b30affbbd60bd9841cbbb879059b5a9a7ee9a928550"
+      "content_hash": "sha256:4a0be63deca2ff5e85c544ad2e05582b321092edf212a2b94cdaea18e77ea2c8"
     },
     {
-      "chunk_id": "c1288eb6-4ce2-4ffb-b4bd-48d0d69e9aaa",
+      "chunk_id": "9f52885d-db9e-4cd5-ac95-655a2f721f9f",
       "text": "The exit load of HDFC Mid Cap Fund - Direct Growth is Exit load of 1% if redeemed within 1 year..",
       "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
       "source": "groww.in",
@@ -752,10 +752,10 @@
       "unit": null,
       "display_value": "Exit load of 1% if redeemed within 1 year.",
       "last_updated": "2026-11-27",
-      "content_hash": "sha256:bb498f7e2408f492d38f7b30affbbd60bd9841cbbb879059b5a9a7ee9a928550"
+      "content_hash": "sha256:4a0be63deca2ff5e85c544ad2e05582b321092edf212a2b94cdaea18e77ea2c8"
     },
     {
-      "chunk_id": "790c2c17-1b67-4c64-9348-6ffcfabf2f79",
+      "chunk_id": "8dc9d975-abd8-4302-911f-5bd02422d636",
       "text": "The minimum SIP amount for HDFC Mid Cap Fund - Direct Growth is ₹100.",
       "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
       "source": "groww.in",
@@ -768,10 +768,10 @@
       "unit": "INR",
       "display_value": "₹100",
       "last_updated": "2026-11-27",
-      "content_hash": "sha256:bb498f7e2408f492d38f7b30affbbd60bd9841cbbb879059b5a9a7ee9a928550"
+      "content_hash": "sha256:4a0be63deca2ff5e85c544ad2e05582b321092edf212a2b94cdaea18e77ea2c8"
     },
     {
-      "chunk_id": "ba090325-6619-4b9b-bb77-46806388f160",
+      "chunk_id": "384e2bb1-e9b9-4852-8f05-a1f4b6d5c8f1",
       "text": "The minimum lumpsum investment for HDFC Mid Cap Fund - Direct Growth is ₹100.",
       "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
       "source": "groww.in",
@@ -784,10 +784,10 @@
       "unit": "INR",
       "display_value": "₹100",
       "last_updated": "2026-11-27",
-      "content_hash": "sha256:bb498f7e2408f492d38f7b30affbbd60bd9841cbbb879059b5a9a7ee9a928550"
+      "content_hash": "sha256:4a0be63deca2ff5e85c544ad2e05582b321092edf212a2b94cdaea18e77ea2c8"
     },
     {
-      "chunk_id": "5368f086-a123-4132-95ab-1afadbea638c",
+      "chunk_id": "aceef87a-3038-4db8-af2f-dea028f65105",
       "text": "The riskometer classification of HDFC Mid Cap Fund - Direct Growth is Moderately High.",
       "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
       "source": "groww.in",
@@ -800,10 +800,10 @@
       "unit": null,
       "display_value": "Moderately High",
       "last_updated": "2026-11-27",
-      "content_hash": "sha256:bb498f7e2408f492d38f7b30affbbd60bd9841cbbb879059b5a9a7ee9a928550"
+      "content_hash": "sha256:4a0be63deca2ff5e85c544ad2e05582b321092edf212a2b94cdaea18e77ea2c8"
     },
     {
-      "chunk_id": "9aa085e0-d95b-4d35-9b54-e4e5a0b7f8d2",
+      "chunk_id": "00ca3d6f-60f7-4983-9bfa-996a74015617",
       "text": "The benchmark index of HDFC Mid Cap Fund - Direct Growth is NIFTY Midcap 150 Total Return Index.",
       "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
       "source": "groww.in",
@@ -816,10 +816,10 @@
       "unit": null,
       "display_value": "NIFTY Midcap 150 Total Return Index",
       "last_updated": "2026-11-27",
-      "content_hash": "sha256:bb498f7e2408f492d38f7b30affbbd60bd9841cbbb879059b5a9a7ee9a928550"
+      "content_hash": "sha256:4a0be63deca2ff5e85c544ad2e05582b321092edf212a2b94cdaea18e77ea2c8"
     },
     {
-      "chunk_id": "f608c767-bda7-4a08-b982-4e49225fe9b6",
+      "chunk_id": "5f418239-2662-4381-950e-8a1e7a4aff7f",
       "text": "The fund category of HDFC Mid Cap Fund - Direct Growth is Equity / Mid Cap.",
       "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
       "source": "groww.in",
@@ -832,10 +832,10 @@
       "unit": null,
       "display_value": "Equity / Mid Cap",
       "last_updated": "2026-11-27",
-      "content_hash": "sha256:bb498f7e2408f492d38f7b30affbbd60bd9841cbbb879059b5a9a7ee9a928550"
+      "content_hash": "sha256:4a0be63deca2ff5e85c544ad2e05582b321092edf212a2b94cdaea18e77ea2c8"
     },
     {
-      "chunk_id": "2a342fd4-ebf5-4606-9883-843bbb4d2312",
+      "chunk_id": "23043910-b7f4-468a-9e0c-7be97ea4d40a",
       "text": "The fund house (AMC) for HDFC Mid Cap Fund - Direct Growth is HDFC.",
       "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
       "source": "groww.in",
@@ -848,10 +848,10 @@
       "unit": null,
       "display_value": "HDFC",
       "last_updated": "2026-11-27",
-      "content_hash": "sha256:bb498f7e2408f492d38f7b30affbbd60bd9841cbbb879059b5a9a7ee9a928550"
+      "content_hash": "sha256:4a0be63deca2ff5e85c544ad2e05582b321092edf212a2b94cdaea18e77ea2c8"
     },
     {
-      "chunk_id": "4b5b000f-4890-42a4-af96-b8c11303c80b",
+      "chunk_id": "fa759df5-fdb4-4d52-b252-9ef59691b190",
       "text": "The NAV of HDFC Mid Cap Fund - Direct Growth is 232.014.",
       "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
       "source": "groww.in",
@@ -864,10 +864,10 @@
       "unit": null,
       "display_value": "232.014",
       "last_updated": "2026-11-27",
-      "content_hash": "sha256:bb498f7e2408f492d38f7b30affbbd60bd9841cbbb879059b5a9a7ee9a928550"
+      "content_hash": "sha256:4a0be63deca2ff5e85c544ad2e05582b321092edf212a2b94cdaea18e77ea2c8"
     },
     {
-      "chunk_id": "937e9b8f-8e78-4935-a195-f8364aeae94f",
+      "chunk_id": "99885259-d206-45aa-a821-ffbf0921eed8",
       "text": "The NAV as-of date for HDFC Mid Cap Fund - Direct Growth is 27-Nov-2026.",
       "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
       "source": "groww.in",
@@ -880,10 +880,10 @@
       "unit": null,
       "display_value": "27-Nov-2026",
       "last_updated": "2026-11-27",
-      "content_hash": "sha256:bb498f7e2408f492d38f7b30affbbd60bd9841cbbb879059b5a9a7ee9a928550"
+      "content_hash": "sha256:4a0be63deca2ff5e85c544ad2e05582b321092edf212a2b94cdaea18e77ea2c8"
     },
     {
-      "chunk_id": "92757870-b672-4650-8798-243469dc1607",
+      "chunk_id": "1594f650-7f15-434b-a227-dae43664d07d",
       "text": "The AUM of HDFC Mid Cap Fund - Direct Growth is 100687.07 crore.",
       "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
       "source": "groww.in",
@@ -896,7 +896,7 @@
       "unit": null,
       "display_value": "100687.07",
       "last_updated": "2026-11-27",
-      "content_hash": "sha256:bb498f7e2408f492d38f7b30affbbd60bd9841cbbb879059b5a9a7ee9a928550"
+      "content_hash": "sha256:4a0be63deca2ff5e85c544ad2e05582b321092edf212a2b94cdaea18e77ea2c8"
     }
   ]
 }
