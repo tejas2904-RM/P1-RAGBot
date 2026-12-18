@@ -1,15 +1,15 @@
 {
-  "last_indexed_at": "2026-12-17T10:35:19.822840+00:00",
+  "last_indexed_at": "2026-12-18T10:04:20.015257+00:00",
   "chunk_count": 56,
   "embedding_model": "text-embedding-3-small",
   "embedding_dim": 1536,
   "collection_name": "mf_facts",
   "index_path": "/home/runner/work/P1-RAGBot/P1-RAGBot/data/vector_store",
   "scheme_content_hashes": {
-    "hdfc-elss": "sha256:f3530d60cdf0d65f0a1c32af7bc38cbda46e164183c3c98948b330bbe9fccef3",
-    "hdfc-equity": "sha256:8fe4b3df37cd049d39c025d54626a31071e7ca8e6fc4b4742e6a15f6f9096617",
-    "hdfc-focused": "sha256:c76ae7ca1767b8955c69798bf4c55206cf5f95b5475bc1b98a4e88e34941e534",
-    "hdfc-large-cap": "sha256:7a0248f2842bbefb4d71af2d3eb7f2a2e8d5c3c2d9a5fe73542c79123bfc1de7",
-    "hdfc-mid-cap": "sha256:982bfe152a200edcfff9cc63aa3cc1ad02f373f0a13e1a06125c5472fbb85fb8"
+    "hdfc-elss": "sha256:af64145ac796d759b21915ebe76dfc25649b39c7f2df81326a6574ba92c87fbe",
+    "hdfc-equity": "sha256:1a56e0d69c06c9a8ab36fb8f3ab4a7219c06cb13571a83e103d1452ebc5f4d8d",
+    "hdfc-focused": "sha256:17b8782d7b293684b4ab0a92278aed747cfe4e9e107d5e956b311724250bcb52",
+    "hdfc-large-cap": "sha256:1438ef2775185bbcd01d9302cba1e4fb7e67327804241f6c57aa8d8a65a22eee",
+    "hdfc-mid-cap": "sha256:11af5b766257e8380d6aa88b9e36dc640f4273f3d2630edc78809c66e24443cb"
   }
 }
